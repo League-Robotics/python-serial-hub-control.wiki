@@ -1,11 +1,8 @@
----
-title: Using the rhsp Python Driver
-blurb: Install the rhsp package and drive REV Hub motors, servos, digital I/O, and sensors from Python.
-order: 20
-slug: rhsp-usage
-tags: [rhsp, rev-hub, python, driver, usage]
-updated: 2026-06-20
----
+# Using the rhsp Python Driver
+
+> Install the rhsp package and drive REV Hub motors, servos, digital I/O, and sensors from Python.
+
+<!-- meta: {"order":20,"slug":"rhsp-usage","tags":["rhsp","rev-hub","python","driver","usage"],"updated":"2026-06-20"} -->
 
 > **Source repository:** [League-Robotics/python-serial-hub-control](https://github.com/League-Robotics/python-serial-hub-control)
 > This page is the task-oriented "how do I drive a hub" guide. For the wire

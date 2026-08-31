@@ -1,10 +1,8 @@
----
-title: REV Hub Serial Protocol (RHSP)
-blurb: Complete wire-protocol reference for the REV Robotics Expansion/Control Hub, with a machine-readable command catalogue.
-order: 10
-slug: rhsp-protocol
-tags: [rhsp, rev-hub, protocol, serial]
----
+# REV Hub Serial Protocol (RHSP)
+
+> Complete wire-protocol reference for the REV Robotics Expansion/Control Hub, with a machine-readable command catalogue.
+
+<!-- meta: {"order":10,"slug":"rhsp-protocol","tags":["rhsp","rev-hub","protocol","serial"]} -->
 
 > **Source repository:** [League-Robotics/python-serial-hub-control](https://github.com/League-Robotics/python-serial-hub-control) — pure-Python driver plus the machine-readable command catalogue **[`protocol.json`](https://github.com/League-Robotics/python-serial-hub-control/blob/main/src/rhsp/protocol.json)** (also mirrored at [`docs/rhsp-protocol.json`](https://github.com/League-Robotics/python-serial-hub-control/blob/main/docs/rhsp-protocol.json)).
 
